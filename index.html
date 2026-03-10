@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comprehensive guide to Wind Energy as a cornerstone of Clean Technology. Explore how wind power is transforming the global energy landscape.">
+    <meta name="keywords" content="wind energy, clean technology, renewable energy, wind turbines, sustainability, offshore wind, onshore wind">
+    <title>Wind Energy | Clean Technology for a Sustainable Future</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌬️</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                    <path d="M20 8 L20 20 L30 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M20 20 L12 30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M20 20 L28 30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                WindEnergy
+            </a>
+            <ul class="nav-links">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#technology">Technology</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#global-impact">Global Impact</a></li>
+                <li><a href="#economics">Economics</a></li>
+                <li><a href="#future">Future</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-particles" id="heroParticles"></div>
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">Clean Technology</div>
+            <h1 class="hero-title">
+                <span class="title-line">The Power</span>
+                <span class="title-line accent">of Wind</span>
+            </h1>
+            <p class="hero-subtitle">Harnessing nature's most abundant renewable resource to build a cleaner, more sustainable energy future for generations to come.</p>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="stat-number" data-target="1021">0</span><span class="stat-suffix">GW</span>
+                    <span class="stat-label">Global Installed Capacity</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-target="7">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">of World Electricity</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-target="130">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Countries with Wind Power</span>
+                </div>
+            </div>
+            <a href="#overview" class="hero-cta">
+                Explore Wind Energy
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M10 4L10 16M10 16L16 10M10 16L4 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+        </div>
+        <div class="hero-turbine">
+            <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg" class="turbine-svg">
+                <!-- Tower -->
+                <path d="M195 200 L185 480 L215 480 L205 200Z" fill="url(#towerGrad)" opacity="0.9"/>
+                <!-- Hub -->
+                <circle cx="200" cy="195" r="12" fill="url(#hubGrad)"/>
+                <!-- Blades -->
+                <g class="turbine-blades" style="transform-origin: 200px 195px;">
+                    <path d="M200 195 L200 30 Q210 30 215 50 L205 195Z" fill="url(#bladeGrad)" opacity="0.85"/>
+                    <path d="M200 195 L330 280 Q325 292 310 285 L200 200Z" fill="url(#bladeGrad)" opacity="0.75"/>
+                    <path d="M200 195 L85 280 Q80 270 90 263 L198 200Z" fill="url(#bladeGrad)" opacity="0.8"/>
+                </g>
+                <defs>
+                    <linearGradient id="towerGrad" x1="200" y1="200" x2="200" y2="480">
+                        <stop offset="0%" stop-color="rgba(255,255,255,0.6)"/>
+                        <stop offset="100%" stop-color="rgba(255,255,255,0.2)"/>
+                    </linearGradient>
+                    <radialGradient id="hubGrad">
+                        <stop offset="0%" stop-color="rgba(255,255,255,0.8)"/>
+                        <stop offset="100%" stop-color="rgba(255,255,255,0.4)"/>
+                    </radialGradient>
+                    <linearGradient id="bladeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="rgba(255,255,255,0.7)"/>
+                        <stop offset="100%" stop-color="rgba(255,255,255,0.3)"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="section overview" id="overview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Understanding Wind Energy</span>
+                <h2 class="section-title">A Pillar of <span class="highlight">Clean Technology</span></h2>
+                <p class="section-desc">Wind energy converts kinetic energy from atmospheric air currents into electricity using wind turbines. As one of the fastest-growing clean energy sources, it plays a critical role in the global transition away from fossil fuels.</p>
+            </div>
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M24 4C12.96 4 4 12.96 4 24s8.96 20 20 20 20-8.96 20-20S35.04 4 24 4zm0 36c-8.84 0-16-7.16-16-16S15.16 8 24 8s16 7.16 16 16-7.16 16-16 16z" fill="currentColor" opacity="0.2"/>
+                            <path d="M24 12v12l8 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Ancient Origins, Modern Innovation</h3>
+                    <p>Wind power has been used for millennia, from ancient sailboats to grain-grinding windmills. Modern turbines evolved from early 20th-century designs into today's engineering marvels standing over 260 meters tall with capacities exceeding 15 MW per unit.</p>
+                </div>
+                <div class="overview-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M8 24h32M24 8v32" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2" opacity="0.2"/>
+                            <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <h3>How Wind Turbines Work</h3>
+                    <p>Wind flows over aerodynamically designed blades, creating lift and causing rotation. The rotor connects to a generator through a drivetrain, converting mechanical energy into electrical energy. Modern turbines use pitch and yaw systems to optimize performance across varying wind conditions.</p>
+                </div>
+                <div class="overview-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M4 36L16 24l8 8 16-20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M30 12h10v10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Exponential Growth Trajectory</h3>
+                    <p>Global wind capacity has grown from just 17 GW in 2000 to over 1,000 GW today. The industry adds roughly 100 GW of new capacity each year, driven by falling costs, supportive policies, and growing urgency around climate change.</p>
+                </div>
+                <div class="overview-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M24 4l6 12h14l-11 8 4 14-13-9-13 9 4-14L4 16h14z" stroke="currentColor" stroke-width="2" fill="currentColor" opacity="0.15"/>
+                        </svg>
+                    </div>
+                    <h3>Clean Energy Leader</h3>
+                    <p>Wind energy produces zero direct greenhouse gas emissions during operation. Over its full lifecycle, a wind turbine generates 50 to 80 times more energy than is used in its manufacture, installation, and decommissioning combined.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="section technology" id="technology">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Engineering Excellence</span>
+                <h2 class="section-title">Wind Turbine <span class="highlight">Technology</span></h2>
+                <p class="section-desc">Modern wind turbines are sophisticated machines combining advanced aerodynamics, materials science, and power electronics to maximize energy capture.</p>
+            </div>
+
+            <div class="tech-types">
+                <div class="tech-type-card" id="onshore">
+                    <div class="tech-type-visual">
+                        <div class="tech-icon-large">
+                            <svg viewBox="0 0 120 120" fill="none">
+                                <rect x="10" y="90" width="100" height="20" rx="4" fill="currentColor" opacity="0.1"/>
+                                <line x1="40" y1="90" x2="38" y2="50" stroke="currentColor" stroke-width="2"/>
+                                <line x1="80" y1="90" x2="78" y2="50" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="40" cy="48" r="4" fill="currentColor" opacity="0.5"/>
+                                <circle cx="80" cy="48" r="4" fill="currentColor" opacity="0.5"/>
+                                <line x1="40" y1="48" x2="40" y2="20" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                <line x1="40" y1="48" x2="55" y2="62" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                <line x1="40" y1="48" x2="25" y2="62" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                <line x1="80" y1="48" x2="80" y2="20" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                <line x1="80" y1="48" x2="95" y2="62" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                <line x1="80" y1="48" x2="65" y2="62" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="tech-type-content">
+                        <h3>Onshore Wind</h3>
+                        <p>The most mature and cost-effective form of wind energy. Onshore turbines are installed on land, typically in open plains, ridgelines, or agricultural areas where wind resources are strong and consistent.</p>
+                        <ul class="tech-specs">
+                            <li><strong>Capacity Range:</strong> 2 - 7 MW per turbine</li>
+                            <li><strong>Hub Height:</strong> 80 - 170 meters</li>
+                            <li><strong>Rotor Diameter:</strong> 120 - 180 meters</li>
+                            <li><strong>Capacity Factor:</strong> 25 - 45%</li>
+                            <li><strong>LCOE:</strong> $24 - $50/MWh</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tech-type-card reverse" id="offshore">
+                    <div class="tech-type-visual">
+                        <div class="tech-icon-large">
+                            <svg viewBox="0 0 120 120" fill="none">
+                                <path d="M0 85 Q30 75 60 85 Q90 95 120 85" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+                                <path d="M0 90 Q30 80 60 90 Q90 100 120 90" stroke="currentColor" stroke-width="1.5" opacity="0.2"/>
+                                <line x1="60" y1="85" x2="58" y2="40" stroke="currentColor" stroke-width="2.5"/>
+                                <circle cx="60" cy="38" r="5" fill="currentColor" opacity="0.5"/>
+                                <line x1="60" y1="38" x2="60" y2="8" stroke="currentColor" stroke-width="2" opacity="0.7"/>
+                                <line x1="60" y1="38" x2="82" y2="55" stroke="currentColor" stroke-width="2" opacity="0.7"/>
+                                <line x1="60" y1="38" x2="38" y2="55" stroke="currentColor" stroke-width="2" opacity="0.7"/>
+                                <rect x="50" y="85" width="20" height="25" rx="2" fill="currentColor" opacity="0.15"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="tech-type-content">
+                        <h3>Offshore Wind</h3>
+                        <p>Installed in ocean or large lake environments, offshore turbines access stronger and more consistent winds. Though more expensive to build and maintain, they deliver higher capacity factors and can be sited near coastal population centers.</p>
+                        <ul class="tech-specs">
+                            <li><strong>Capacity Range:</strong> 8 - 18 MW per turbine</li>
+                            <li><strong>Hub Height:</strong> 100 - 175 meters</li>
+                            <li><strong>Rotor Diameter:</strong> 170 - 260 meters</li>
+                            <li><strong>Capacity Factor:</strong> 40 - 60%</li>
+                            <li><strong>LCOE:</strong> $50 - $100/MWh</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tech-type-card" id="floating">
+                    <div class="tech-type-visual">
+                        <div class="tech-icon-large">
+                            <svg viewBox="0 0 120 120" fill="none">
+                                <path d="M0 70 Q30 60 60 70 Q90 80 120 70" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+                                <path d="M0 75 Q30 65 60 75 Q90 85 120 75" stroke="currentColor" stroke-width="1.5" opacity="0.2"/>
+                                <path d="M45 75 L55 100 L65 100 L75 75" stroke="currentColor" stroke-width="1.5" fill="currentColor" opacity="0.1"/>
+                                <line x1="50" y1="100" x2="45" y2="115" stroke="currentColor" stroke-width="1" opacity="0.3" stroke-dasharray="3 3"/>
+                                <line x1="60" y1="100" x2="60" y2="118" stroke="currentColor" stroke-width="1" opacity="0.3" stroke-dasharray="3 3"/>
+                                <line x1="70" y1="100" x2="75" y2="115" stroke="currentColor" stroke-width="1" opacity="0.3" stroke-dasharray="3 3"/>
+                                <line x1="60" y1="70" x2="58" y2="30" stroke="currentColor" stroke-width="2.5"/>
+                                <circle cx="60" cy="28" r="5" fill="currentColor" opacity="0.5"/>
+                                <line x1="60" y1="28" x2="60" y2="3" stroke="currentColor" stroke-width="1.5" opacity="0.7"/>
+                                <line x1="60" y1="28" x2="80" y2="42" stroke="currentColor" stroke-width="1.5" opacity="0.7"/>
+                                <line x1="60" y1="28" x2="40" y2="42" stroke="currentColor" stroke-width="1.5" opacity="0.7"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="tech-type-content">
+                        <h3>Floating Offshore Wind</h3>
+                        <p>An emerging technology that uses floating platforms anchored to the seabed, enabling wind farms in deep waters where fixed foundations are impractical. This unlocks vast untapped wind resources over deep ocean areas.</p>
+                        <ul class="tech-specs">
+                            <li><strong>Capacity Range:</strong> 8 - 15+ MW per turbine</li>
+                            <li><strong>Water Depth:</strong> 60 - 1,000+ meters</li>
+                            <li><strong>Platform Types:</strong> Spar, Semi-sub, TLP</li>
+                            <li><strong>Capacity Factor:</strong> 45 - 65%</li>
+                            <li><strong>Status:</strong> Commercial-scale pilots underway</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Components -->
+            <div class="components-section">
+                <h3 class="subsection-title">Key Turbine Components</h3>
+                <div class="components-grid">
+                    <div class="component-card">
+                        <div class="component-number">01</div>
+                        <h4>Rotor Blades</h4>
+                        <p>Made from fiberglass and carbon fiber composites, blades are aerodynamically shaped to maximize energy capture. Modern blades exceed 100 meters in length and feature active pitch control.</p>
+                    </div>
+                    <div class="component-card">
+                        <div class="component-number">02</div>
+                        <h4>Nacelle</h4>
+                        <p>The housing atop the tower containing the drivetrain, generator, and control systems. Modern nacelles can weigh over 400 tonnes and house sophisticated monitoring equipment.</p>
+                    </div>
+                    <div class="component-card">
+                        <div class="component-number">03</div>
+                        <h4>Generator</h4>
+                        <p>Converts rotational energy into electricity. Most modern turbines use permanent magnet synchronous generators or doubly-fed induction generators for efficient power conversion.</p>
+                    </div>
+                    <div class="component-card">
+                        <div class="component-number">04</div>
+                        <h4>Tower &amp; Foundation</h4>
+                        <p>Steel or concrete towers support the nacelle and rotor at optimal height. Foundations vary from reinforced concrete onshore to monopiles, jackets, or floating platforms offshore.</p>
+                    </div>
+                    <div class="component-card">
+                        <div class="component-number">05</div>
+                        <h4>Power Electronics</h4>
+                        <p>Converters and transformers condition the variable-frequency electricity produced by the turbine into grid-compatible power, enabling stable integration with the electrical network.</p>
+                    </div>
+                    <div class="component-card">
+                        <div class="component-number">06</div>
+                        <h4>Control Systems</h4>
+                        <p>SCADA systems, sensors, and AI-driven algorithms continuously monitor performance and adjust blade pitch, yaw angle, and power output to optimize generation and protect the turbine.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section benefits" id="benefits">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why Wind Energy</span>
+                <h2 class="section-title">Environmental &amp; Social <span class="highlight">Benefits</span></h2>
+                <p class="section-desc">Wind energy delivers transformative advantages across environmental, economic, and social dimensions, making it a cornerstone of the clean energy transition.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card featured">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="2" opacity="0.2"/>
+                            <path d="M32 12C21 12 12 21 12 32s9 20 20 20 20-9 20-20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M32 8v4M32 52v4M8 32h4M52 32h4" stroke="currentColor" stroke-width="2" opacity="0.4"/>
+                            <path d="M24 32a8 8 0 1 0 16 0" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Zero Operational Emissions</h3>
+                    <p>Wind turbines produce electricity with no direct CO2, NOx, SOx, or particulate matter emissions. Every MWh of wind energy displaces roughly 0.5 to 1.0 tonnes of CO2 compared to fossil fuel generation, directly combating climate change.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M32 16v32M24 20l8-8 8 8M24 44l8 8 8-8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Water Conservation</h3>
+                    <p>Unlike thermal power plants, wind turbines require virtually no water for operation. This is critical as water scarcity intensifies globally, saving billions of liters annually.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <rect x="12" y="28" width="8" height="24" rx="2" fill="currentColor" opacity="0.2"/>
+                            <rect x="24" y="20" width="8" height="32" rx="2" fill="currentColor" opacity="0.3"/>
+                            <rect x="36" y="14" width="8" height="38" rx="2" fill="currentColor" opacity="0.4"/>
+                            <rect x="48" y="8" width="8" height="44" rx="2" fill="currentColor" opacity="0.5"/>
+                        </svg>
+                    </div>
+                    <h3>Job Creation</h3>
+                    <p>The global wind industry employs over 1.4 million workers in manufacturing, installation, maintenance, and engineering. These are skilled, well-paying jobs distributed across urban and rural communities.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M16 48L32 16L48 48H16Z" stroke="currentColor" stroke-width="2.5" fill="currentColor" opacity="0.1" stroke-linejoin="round"/>
+                            <line x1="32" y1="30" x2="32" y2="38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="32" cy="42" r="1.5" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Energy Independence</h3>
+                    <p>Wind is a domestic resource available in every country. Expanding wind power reduces dependence on imported fossil fuels, enhancing national energy security and price stability.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M12 32C12 20 20 12 32 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M52 32C52 44 44 52 32 52" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="32" cy="32" r="6" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Land Compatibility</h3>
+                    <p>Wind farms use only 1-2% of their total land footprint for turbines and access roads. The remaining land remains available for agriculture, grazing, and natural habitat, enabling dual use of land resources.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M20 44l8-8 6 6 12-14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <rect x="12" y="12" width="40" height="40" rx="4" stroke="currentColor" stroke-width="2" opacity="0.2"/>
+                        </svg>
+                    </div>
+                    <h3>Rapid Deployment</h3>
+                    <p>Wind farms can be permitted, built, and connected to the grid within 2-4 years. This speed of deployment makes wind a practical solution for meeting near-term climate targets and growing electricity demand.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Impact Section -->
+    <section class="section global-impact" id="global-impact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Worldwide Deployment</span>
+                <h2 class="section-title">Global Wind Energy <span class="highlight">Landscape</span></h2>
+                <p class="section-desc">Wind energy has become a truly global industry with significant installations across every inhabited continent.</p>
+            </div>
+
+            <div class="leaders-grid">
+                <div class="leader-card">
+                    <div class="leader-rank">1</div>
+                    <div class="leader-info">
+                        <h4>China</h4>
+                        <div class="leader-bar">
+                            <div class="bar-fill" data-width="100"></div>
+                        </div>
+                        <span class="leader-capacity">~450 GW installed</span>
+                    </div>
+                </div>
+                <div class="leader-card">
+                    <div class="leader-rank">2</div>
+                    <div class="leader-info">
+                        <h4>United States</h4>
+                        <div class="leader-bar">
+                            <div class="bar-fill" data-width="35"></div>
+                        </div>
+                        <span class="leader-capacity">~155 GW installed</span>
+                    </div>
+                </div>
+                <div class="leader-card">
+                    <div class="leader-rank">3</div>
+                    <div class="leader-info">
+                        <h4>Germany</h4>
+                        <div class="leader-bar">
+                            <div class="bar-fill" data-width="16"></div>
+                        </div>
+                        <span class="leader-capacity">~72 GW installed</span>
+                    </div>
+                </div>
+                <div class="leader-card">
+                    <div class="leader-rank">4</div>
+                    <div class="leader-info">
+                        <h4>India</h4>
+                        <div class="leader-bar">
+                            <div class="bar-fill" data-width="12"></div>
+                        </div>
+                        <span class="leader-capacity">~46 GW installed</span>
+                    </div>
+                </div>
+                <div class="leader-card">
+                    <div class="leader-rank">5</div>
+                    <div class="leader-info">
+                        <h4>Spain</h4>
+                        <div class="leader-bar">
+                            <div class="bar-fill" data-width="8"></div>
+                        </div>
+                        <span class="leader-capacity">~31 GW installed</span>
+                    </div>
+                </div>
+                <div class="leader-card">
+                    <div class="leader-rank">6</div>
+                    <div class="leader-info">
+                        <h4>United Kingdom</h4>
+                        <div class="leader-bar">
+                            <div class="bar-fill" data-width="7"></div>
+                        </div>
+                        <span class="leader-capacity">~30 GW installed</span>
+                    </div>
+                </div>
+                <div class="leader-card">
+                    <div class="leader-rank">7</div>
+                    <div class="leader-info">
+                        <h4>Brazil</h4>
+                        <div class="leader-bar">
+                            <div class="bar-fill" data-width="7"></div>
+                        </div>
+                        <span class="leader-capacity">~28 GW installed</span>
+                    </div>
+                </div>
+                <div class="leader-card">
+                    <div class="leader-rank">8</div>
+                    <div class="leader-info">
+                        <h4>France</h4>
+                        <div class="leader-bar">
+                            <div class="bar-fill" data-width="5.5"></div>
+                        </div>
+                        <span class="leader-capacity">~23 GW installed</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="impact-callout">
+                <div class="callout-content">
+                    <h3>Regional Highlight: Denmark</h3>
+                    <p>Denmark leads the world in wind energy penetration, with wind regularly supplying over 50% of its electricity. The country pioneered modern wind energy technology in the 1970s and continues to be a global leader in turbine manufacturing and offshore wind development.</p>
+                </div>
+                <div class="callout-stat">
+                    <span class="callout-number">55%</span>
+                    <span class="callout-label">of Denmark's electricity from wind</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Economics Section -->
+    <section class="section economics" id="economics">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Financial Perspective</span>
+                <h2 class="section-title">The Economics of <span class="highlight">Wind Power</span></h2>
+                <p class="section-desc">Wind energy has achieved remarkable cost reductions, making it one of the cheapest sources of new electricity generation in most markets worldwide.</p>
+            </div>
+
+            <div class="economics-highlight">
+                <div class="econ-stat-card">
+                    <div class="econ-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M8 40L16 28L24 32L40 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M32 12H40V20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="econ-value">~72%</div>
+                    <div class="econ-label">Cost Reduction in Onshore Wind Since 2009</div>
+                </div>
+                <div class="econ-stat-card">
+                    <div class="econ-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+                            <path d="M24 14v4M24 30v4M18 24h-4M34 24h-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M28 20h-5a3 3 0 0 0 0 6h2a3 3 0 0 1 0 6h-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="econ-value">$24-50</div>
+                    <div class="econ-label">LCOE per MWh for Onshore Wind (USD)</div>
+                </div>
+                <div class="econ-stat-card">
+                    <div class="econ-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="8" width="32" height="32" rx="4" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+                            <path d="M16 30V24M24 30V18M32 30V14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="econ-value">$143B</div>
+                    <div class="econ-label">Global Wind Investment in 2023</div>
+                </div>
+            </div>
+
+            <div class="cost-comparison">
+                <h3 class="subsection-title">Levelized Cost Comparison ($/MWh)</h3>
+                <div class="comparison-bars">
+                    <div class="comp-bar-row">
+                        <span class="comp-label">Onshore Wind</span>
+                        <div class="comp-bar-track">
+                            <div class="comp-bar-fill wind" data-width="28" style="--bar-color: var(--accent);">
+                                <span class="comp-value">$24-50</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comp-bar-row">
+                        <span class="comp-label">Solar PV</span>
+                        <div class="comp-bar-track">
+                            <div class="comp-bar-fill solar" data-width="30" style="--bar-color: #f59e0b;">
+                                <span class="comp-value">$24-56</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comp-bar-row">
+                        <span class="comp-label">Offshore Wind</span>
+                        <div class="comp-bar-track">
+                            <div class="comp-bar-fill offshore" data-width="48" style="--bar-color: #06b6d4;">
+                                <span class="comp-value">$50-100</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comp-bar-row">
+                        <span class="comp-label">Natural Gas</span>
+                        <div class="comp-bar-track">
+                            <div class="comp-bar-fill gas" data-width="50" style="--bar-color: #94a3b8;">
+                                <span class="comp-value">$45-74</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comp-bar-row">
+                        <span class="comp-label">Coal</span>
+                        <div class="comp-bar-track">
+                            <div class="comp-bar-fill coal" data-width="72" style="--bar-color: #64748b;">
+                                <span class="comp-value">$65-152</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comp-bar-row">
+                        <span class="comp-label">Nuclear</span>
+                        <div class="comp-bar-track">
+                            <div class="comp-bar-fill nuclear" data-width="80" style="--bar-color: #a78bfa;">
+                                <span class="comp-value">$100-190</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="comparison-note">Source: IRENA Renewable Power Generation Costs & Lazard LCOE Analysis. Ranges reflect regional variations. Figures do not include subsidies.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenges Section -->
+    <section class="section challenges" id="challenges">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Honest Assessment</span>
+                <h2 class="section-title">Challenges &amp; <span class="highlight">Solutions</span></h2>
+                <p class="section-desc">Like all energy sources, wind power faces real challenges. The industry is actively developing innovative solutions to address each one.</p>
+            </div>
+            <div class="challenges-grid">
+                <div class="challenge-card">
+                    <div class="challenge-header">
+                        <div class="challenge-icon">
+                            <svg viewBox="0 0 32 32" fill="none">
+                                <path d="M4 24 Q8 16 16 20 Q24 12 28 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h4>Intermittency</h4>
+                    </div>
+                    <p class="challenge-desc">Wind does not blow at constant speeds, creating variability in power output that must be managed.</p>
+                    <div class="solution">
+                        <span class="solution-tag">Solutions</span>
+                        <p>Grid-scale battery storage, geographic diversification of wind farms, advanced weather forecasting, grid interconnections, demand-side flexibility, and hybrid wind-solar-storage plants.</p>
+                    </div>
+                </div>
+                <div class="challenge-card">
+                    <div class="challenge-header">
+                        <div class="challenge-icon">
+                            <svg viewBox="0 0 32 32" fill="none">
+                                <circle cx="16" cy="10" r="4" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 28 Q8 18 16 18 Q24 18 24 28" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h4>Wildlife Impact</h4>
+                    </div>
+                    <p class="challenge-desc">Turbines can pose risks to birds and bats through collisions and habitat displacement.</p>
+                    <div class="solution">
+                        <span class="solution-tag">Solutions</span>
+                        <p>Radar-based detection and curtailment systems, careful site selection using migration data, biodiversity-sensitive design, painting blade tips for visibility, and ultrasonic deterrent devices for bats.</p>
+                    </div>
+                </div>
+                <div class="challenge-card">
+                    <div class="challenge-header">
+                        <div class="challenge-icon">
+                            <svg viewBox="0 0 32 32" fill="none">
+                                <rect x="6" y="6" width="20" height="20" rx="3" stroke="currentColor" stroke-width="2"/>
+                                <path d="M6 16h20M16 6v20" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+                            </svg>
+                        </div>
+                        <h4>Grid Integration</h4>
+                    </div>
+                    <p class="challenge-desc">High wind penetration requires significant grid upgrades and new transmission infrastructure.</p>
+                    <div class="solution">
+                        <span class="solution-tag">Solutions</span>
+                        <p>HVDC transmission lines, smart grid technologies, grid-forming inverters that provide synthetic inertia, expanded interconnection between regions, and advanced energy management systems.</p>
+                    </div>
+                </div>
+                <div class="challenge-card">
+                    <div class="challenge-header">
+                        <div class="challenge-icon">
+                            <svg viewBox="0 0 32 32" fill="none">
+                                <path d="M16 4v8M8 8l4 6M24 8l-4 6M4 20h24M8 24l8 4 8-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h4>Blade Recyclability</h4>
+                    </div>
+                    <p class="challenge-desc">Composite turbine blades have historically been difficult to recycle at end of life.</p>
+                    <div class="solution">
+                        <span class="solution-tag">Solutions</span>
+                        <p>Thermoplastic resin blades enabling full recyclability, chemical recycling processes (pyrolysis, solvolysis), repurposing blades for construction materials, and industry pledges for zero-waste-to-landfill by 2030.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Section -->
+    <section class="section future" id="future">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Looking Ahead</span>
+                <h2 class="section-title">The Future of <span class="highlight">Wind Energy</span></h2>
+                <p class="section-desc">Technological innovation and policy ambition are set to dramatically expand wind energy's role in the global clean energy system.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">Near Term (2025-2030)</span>
+                        <h4>Scaling Up</h4>
+                        <p>20+ MW offshore turbines entering production. Onshore repowering programs replacing aging turbines with modern, higher-capacity models. Global capacity projected to reach 1,400+ GW. First commercial floating wind farms operational.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">Medium Term (2030-2040)</span>
+                        <h4>System Integration</h4>
+                        <p>Wind-powered green hydrogen production at scale. Fully recyclable turbine blades standard. AI-optimized wind farm operations. Deep-water floating wind farms providing significant generation capacity. Integrated wind-storage systems common.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">Long Term (2040-2050)</span>
+                        <h4>Dominant Energy Source</h4>
+                        <p>Wind energy projected to supply over 30% of global electricity. Airborne wind energy systems potentially commercial. Fully circular economy for turbine materials. Combined with solar and storage, wind forms the backbone of a decarbonized power system.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="innovations-grid">
+                <h3 class="subsection-title">Emerging Innovations</h3>
+                <div class="innovation-cards">
+                    <div class="innovation-card">
+                        <h4>Airborne Wind Energy</h4>
+                        <p>Kites and tethered drones accessing powerful, consistent winds at altitudes of 300-600 meters, where wind speeds are significantly higher and more reliable than at traditional hub heights.</p>
+                    </div>
+                    <div class="innovation-card">
+                        <h4>Green Hydrogen Production</h4>
+                        <p>Wind-powered electrolysis producing clean hydrogen for industrial processes, transport, and long-duration energy storage, creating a versatile clean fuel from wind energy.</p>
+                    </div>
+                    <div class="innovation-card">
+                        <h4>Digital Twin Technology</h4>
+                        <p>Virtual replicas of turbines and wind farms enabling predictive maintenance, performance optimization, and accelerated design iteration through real-time simulation and machine learning.</p>
+                    </div>
+                    <div class="innovation-card">
+                        <h4>Superconducting Generators</h4>
+                        <p>High-temperature superconducting generators promise dramatic reductions in nacelle weight and size, enabling even larger and more efficient turbines while reducing material requirements.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Wind Energy Is Our Future</h2>
+                <p>From ancient windmills to modern turbines generating enough power for thousands of homes, wind energy has proven itself as a reliable, affordable, and essential component of clean technology. The transition to a sustainable energy system is underway, and wind is leading the charge.</p>
+                <div class="cta-links">
+                    <a href="https://gwec.net" target="_blank" rel="noopener noreferrer" class="cta-link">Global Wind Energy Council</a>
+                    <a href="https://www.irena.org/wind" target="_blank" rel="noopener noreferrer" class="cta-link">IRENA Wind Energy</a>
+                    <a href="https://www.iea.org/energy-system/renewables/wind" target="_blank" rel="noopener noreferrer" class="cta-link">IEA Wind Reports</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <svg class="footer-logo" viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                        <path d="M20 8 L20 20 L30 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M20 20 L12 30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M20 20 L28 30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <span>WindEnergy</span>
+                </div>
+                <p class="footer-text">An informational resource on wind energy as clean technology. Data sourced from IRENA, GWEC, IEA, and industry reports.</p>
+                <p class="footer-copyright">&copy; 2026 Wind Energy Resource. Built for a cleaner future.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
